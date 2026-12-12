@@ -9,10 +9,6 @@ Aplicación móvil desarrollada con React Native y Expo para lectura y seguimien
 - React Native y Expo.
 - Expo EAS
 
-<em>Pantalla principal y plan de lectura diaria</em>
-<br>
-<img src="./assets/panDiario1.png" alt="Pantalla principal de Pan Diario 365" width="280" />
-
-<em> Segunda vista de Pan Diario 365 </em>
-<br>
-<img src="./assets/panDiario2.png" alt="Segunda vista de Pan Diario 365" width="280" />
+| **Pantalla principal** | **Segunda vista de Pan Diario 365** |
+| :---: | :---: |
+| <img src="./assets/panDiario1.png" alt="Pantalla principal de Pan Diario 365" width="240" /> | <img src="./assets/panDiario2.png" alt="Segunda vista de Pan Diario 365" width="240" /> |
