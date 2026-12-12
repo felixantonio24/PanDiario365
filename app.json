@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "PanDiario",
+    "slug": "PanDiario",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png", 
+        "backgroundColor": "#E6F4FE"
+      },
+      "package": "com.felix.antonio.dev.PanDiario"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "fa97c4c0-9ad2-437f-9691-ffefe32ae98c"
+      }
+    }
+  }
+}
