@@ -1,14 +1,18 @@
 # PanDiario365
-Aplicacion móvil desarrollada con React Native y Expo para lectura y seguimiento diario.
+Aplicación móvil desarrollada con React Native y Expo para lectura y seguimiento diario.
 
 ## Funciones Principales
 - Lectura y avances.
 - Recordatorio y notificación.
 
-## Tegnologías
+## Tecgnologías
 - React Native y Expo.
 - Expo EAS
 
-![Pantalla Principal](./assets/panDiario1.png)
+<em>Pantalla principal y plan de lectura diaria</em>
+<br>
+<img src="./assets/panDiario1.png" alt="Pantalla principal de Pan Diario 365" width="280" />
 
-![Segunda vista de Pan Diario 365](./assets/panDiario2.png)
+<em> Segunda vista de Pan Diario 365 </em>
+<br>
+<img src="./assets/panDiario2.png" alt="Segunda vista de Pan Diario 365" width="280" />
